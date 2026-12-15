@@ -19,15 +19,15 @@ Este repositório contém apenas a página de downloads e as distribuições do 
 <!-- downloads:start -->
 ## Downloads
 
-Versão **v0.2.49**.
+Versão **v0.2.50**.
 
 | Sistema | Download |
 | --- | --- |
-| Windows 64 bits | [Instalador](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.49/Poke-IO-Board-Setup-0.2.49.exe) |
-| Linux x86_64 | [AppImage](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.49/Poke-IO-Board-0.2.49-x86_64.AppImage) |
+| Windows 64 bits | [Instalador](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.50/Poke-IO-Board-Setup-0.2.50.exe) |
+| Linux x86_64 | [AppImage](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.50/Poke-IO-Board-0.2.50-x86_64.AppImage) |
 
-[SHA256SUMS.txt](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.49/SHA256SUMS.txt)
-[SHA256SUMS-linux.txt](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.49/SHA256SUMS-linux.txt)
+[SHA256SUMS.txt](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.50/SHA256SUMS.txt)
+[SHA256SUMS-linux.txt](https://github.com/felipeaalves20/poke-io-board-releases/releases/download/v0.2.50/SHA256SUMS-linux.txt)
 
 No Linux, permita executar o arquivo com `chmod +x Poke-IO-Board-*-x86_64.AppImage` e abra o AppImage no ambiente gráfico.
 
